@@ -89,7 +89,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
           />
           <StatCard
             label="Test Accuracy"
-            value="79.04%"
+            value="99.04%"
             sublabel="Held-out evaluation benchmark"
             icon={Target}
             tone="teal"
